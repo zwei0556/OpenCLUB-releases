@@ -1,0 +1,9 @@
+{
+    "version":  "v49",
+    "versionCode":  49,
+    "url":  "https://github.com/zwei0556/OpenCLUB-releases/releases/download/v49/OpenCLUB-v49.apk",
+    "size":  248629253,
+    "sha256":  "C26F8576F8BBBD05DDC9CE841205986920BC6B60C4D939A4802153B3254C1F6D",
+    "notes":  "- 移除账号页「会员续费与套餐选购」整栏\n- 清理音乐引导页残留署名\n- 会员与云端哨兵显示有效至 2099\n- 修复哨兵向导参考图报错",
+    "publishedAt":  "2026-12-14"
+}
