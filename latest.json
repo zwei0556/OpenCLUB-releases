@@ -1,9 +1,9 @@
 {
-    "version":  "v56",
-    "versionCode":  56,
-    "url":  "https://github.com/zwei0556/OpenCLUB-releases/releases/download/v56/OpenCLUB-v56.apk",
-    "size":  253364313,
-    "sha256":  "E354A14DBED72E4FFFCFDA178E6BBDB66DE8827AA0E8E162CE6CBAA0B516FD72",
-    "notes":  "v56：开屏画面升级为 2560×1440（与车机 16:9 屏幕 1:1）；兼容 Android 9 车机；桌面图标 OpenCLUB；会员与哨兵授权保持有效；下载后自动校验 SHA256。安装前请先卸载旧版 OpenCLUB/FFCLUB。",
-    "publishedAt":  "2026-12-14T05:16:25Z"
+    "version":  "v60",
+    "versionCode":  60,
+    "url":  "https://github.com/zwei0556/OpenCLUB-releases/releases/download/v60/OpenCLUB-v60.apk",
+    "size":  254134594,
+    "sha256":  "580751AC0007961ABA5A0068B986A0635DC0ECDD1218C131443D58155C435822",
+    "notes":  "v60：桌面图标高清化（adaptive icon，不再模糊偏小）；开屏 2560×1440 适配车机；修复「已是最新版本仍提示更新」；会员与哨兵授权保持有效；下载后自动校验 SHA256。安装前请先卸载旧版 OpenCLUB/FFCLUB。",
+    "publishedAt":  "2026-12-14T08:02:25Z"
 }
