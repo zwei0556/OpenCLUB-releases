@@ -1,9 +1,9 @@
 {
-    "version":  "v54",
-    "versionCode":  54,
-    "url":  "https://github.com/zwei0556/OpenCLUB-releases/releases/download/v54/OpenCLUB-v54.apk",
-    "size":  248694847,
-    "sha256":  "806464EBAB4A0607E55B742721B3500B0717315EA82C9760F8012B07D8EA8DB6",
-    "notes":  "- 更新包下载后自动校验 SHA256，防止下载被篡改或损坏\n- 桌面图标与开屏画面全面换新\n- 版本信息保留原始包版本（如 原包 0.8.0 (395)）\n- 检查更新不再要求登录车机账号",
-    "publishedAt":  "2026-12-14"
+    "version":  "v55",
+    "versionCode":  55,
+    "url":  "https://github.com/zwei0556/OpenCLUB-releases/releases/download/v55/OpenCLUB-v55.apk",
+    "size":  251684953,
+    "sha256":  "03C30DCADDFDEF03486E3D0DA787FCCB47AB5B66EDFA8F3BB56826F5C88CF51C",
+    "notes":  "v55：开屏改为整屏横版画面；桌面图标为 OpenCLUB 新图标；会员与哨兵授权保持有效；下载后自动校验 SHA256。安装前请先卸载旧版 OpenCLUB/FFCLUB。",
+    "publishedAt":  "2026-12-14T03:22:38Z"
 }
