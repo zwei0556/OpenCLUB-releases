@@ -1,9 +1,9 @@
 {
-    "version":  "v53",
-    "versionCode":  53,
-    "url":  "https://github.com/zwei0556/OpenCLUB-releases/releases/download/v49/OpenCLUB-v49.apk",
-    "size":  248629253,
-    "sha256":  "C26F8576F8BBBD05DDC9CE841205986920BC6B60C4D939A4802153B3254C1F6D",
-    "notes":  "测试更新提示（v53）",
+    "version":  "v52",
+    "versionCode":  52,
+    "url":  "https://github.com/zwei0556/OpenCLUB-releases/releases/download/v52/OpenCLUB-v52.apk",
+    "size":  248637503,
+    "sha256":  "329428D5AEBBFEA6C64358110F23705C651C2A1B88B6AE168E13D139F4FB8999",
+    "notes":  "- 移除账号页「会员续费与套餐选购」整栏\n- 新增启动自动检查更新（发现新版本弹窗提示，可直接下载安装）\n- 会员与云端哨兵显示有效至 2099\n- 清理残留第三方署名",
     "publishedAt":  "2026-12-14"
 }
