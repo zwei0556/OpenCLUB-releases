@@ -1,9 +1,9 @@
 {
-    "version":  "v53",
-    "versionCode":  53,
-    "url":  "https://github.com/zwei0556/OpenCLUB-releases/releases/download/v53/OpenCLUB-v53.apk",
-    "size":  248637503,
-    "sha256":  "0C5F6B64B82337C3849A96C0E0B44AB3F7445CD20EAE6938073CA9797F667B4B",
-    "notes":  "- 版本信息保留原始包版本（build v53 · 原包 0.8.0 (395)）\n- 检查更新改为本地清单检测，不再要求登录车机账号\n- 移除账号页会员续费与套餐选购整栏\n- 会员与云端哨兵有效至 2099",
+    "version":  "v54",
+    "versionCode":  54,
+    "url":  "https://github.com/zwei0556/OpenCLUB-releases/releases/download/v54/OpenCLUB-v54.apk",
+    "size":  248694847,
+    "sha256":  "806464EBAB4A0607E55B742721B3500B0717315EA82C9760F8012B07D8EA8DB6",
+    "notes":  "- 更新包下载后自动校验 SHA256，防止下载被篡改或损坏\n- 桌面图标与开屏画面全面换新\n- 版本信息保留原始包版本（如 原包 0.8.0 (395)）\n- 检查更新不再要求登录车机账号",
     "publishedAt":  "2026-12-14"
 }
